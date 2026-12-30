@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="docs/assets/readme-banner.png" alt="Clearcote Tracker: which websites work in a cloud browser, next to Clyde the chameleon" width="100%" />
+<img src="docs/assets/readme-banner.png" alt="Clearcote Tracker: which websites work in Clearcote, next to Clyde the chameleon" width="100%" />
 
-# Clearcote Tracker: which websites work in a cloud browser
+# Clearcote Tracker: which websites work in Clearcote
 
-**207 popular websites, checked in a hosted browser.**
+**207 popular websites, checked with Clearcote on a Windows PC.**
 
-![works: 191](https://img.shields.io/badge/works-191-12b9ad?style=flat-square&labelColor=0d0f14)
-![not yet: 16](https://img.shields.io/badge/not_yet-16-12b9ad?style=flat-square&labelColor=0d0f14)
+![works: 187](https://img.shields.io/badge/works-187-12b9ad?style=flat-square&labelColor=0d0f14)
+![not yet: 20](https://img.shields.io/badge/not_yet-20-12b9ad?style=flat-square&labelColor=0d0f14)
 ![websites: 207](https://img.shields.io/badge/websites-207-12b9ad?style=flat-square&labelColor=0d0f14)
 ![updated: 30 Dec 2026](https://img.shields.io/badge/updated-30_Dec_2026-12b9ad?style=flat-square&labelColor=0d0f14)
 [![Discord](https://img.shields.io/badge/Discord-join-12b9ad?logo=discord&logoColor=white&style=flat-square&labelColor=0d0f14&color=12b9ad)](https://discord.gg/WxvCjAnXZm)
@@ -16,7 +16,7 @@
 
 </div>
 
-A public status list of **207 popular websites** and whether they load in a [Clearcote](https://www.clearcotelabs.com) hosted cloud browser. Covers e-commerce, travel, real estate, tickets, jobs, news, social media, sports betting and more.
+A public status list of **207 popular websites** and whether they load in the [Clearcote](https://www.clearcotelabs.com) browser, running on a normal Windows PC. Covers e-commerce, travel, real estate, tickets, jobs, news, social media, sports betting and more.
 
 **Jump to:** [Doesn't work yet](#-doesnt-work-yet) · [Benchmark](#benchmark-strict-rules) · [All websites](#all-websites-by-category) · [Shopping & marketplaces](#shopping--marketplaces) · [Groceries & delivery](#groceries--delivery) · [Travel & hotels](#travel--hotels) · [Real estate](#real-estate) · [Cars](#cars) · [Tickets & events](#tickets--events) · [Jobs & business](#jobs--business) · [News & finance](#news--finance) · [Shipping & logistics](#shipping--logistics) · [Apps & media](#apps--media) · [Sports betting](#sports-betting) · [Search, social & tools](#search-social--tools)
 
@@ -24,36 +24,36 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 
 | Website | Category | Why | Last checked |
 | --- | --- | --- | --- |
-| aliexpress.com | Shopping & marketplaces | Puts a verification window over the page, which was not solved | 30 Dec 2026 |
-| bol.com | Shopping & marketplaces | Blocks the IP addresses we connected from | 30 Dec 2026 |
-| ebay.com | Shopping & marketplaces | Shows an error page instead of the site | 30 Dec 2026 |
-| norauto.es | Shopping & marketplaces | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
-| pokemoncenter.com | Shopping & marketplaces | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
-| shopee.sg | Shopping & marketplaces | Shows a slider puzzle, which the challenge service did not get past | 30 Dec 2026 |
-| smythstoys.com | Shopping & marketplaces | Shows an access-denied page or a security check | 30 Dec 2026 |
-| uniqlo.com | Shopping & marketplaces | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
-| opentable.com | Groceries & delivery | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
+| aliexpress.com | Shopping & marketplaces | Puts a robot check over the page | 30 Dec 2026 |
+| norauto.es | Shopping & marketplaces | Blocks the visit with its own message | 30 Dec 2026 |
+| shopee.sg | Shopping & marketplaces | Shows a slider puzzle | 30 Dec 2026 |
+| smythstoys.com | Shopping & marketplaces | Shows a security check | 30 Dec 2026 |
+| target.com | Shopping & marketplaces | Shows a "press and hold" check | 30 Dec 2026 |
+| uniqlo.com | Shopping & marketplaces | Shows an access-denied page | 30 Dec 2026 |
+| wayfair.com | Shopping & marketplaces | Shows a "press and hold" check | 30 Dec 2026 |
+| expedia.com | Travel & hotels | Shows a slider puzzle | 30 Dec 2026 |
 | goibibo.com | Travel & hotels | The connection fails before the page loads | 30 Dec 2026 |
-| voeazul.com.br | Travel & hotels | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
-| g2.com | Jobs & business | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
-| google.com (Jobs) | Jobs & business | Shows a robot check, which the challenge service did not get past | 30 Dec 2026 |
-| yelp.com | Jobs & business | Shows an access-denied or blocked page on every connection we tried | 30 Dec 2026 |
-| google.com (Search) | Search, social & tools | Shows a robot check, which the challenge service did not get past | 30 Dec 2026 |
-| reddit.com | Search, social & tools | Shows a robot check, which the challenge service did not get past | 30 Dec 2026 |
+| voeazul.com.br | Travel & hotels | Blocks the visit with its own message | 30 Dec 2026 |
+| zillow.com | Real estate | Shows a "press and hold" check | 30 Dec 2026 |
+| g2.com | Jobs & business | Blocks the visit with its own message | 30 Dec 2026 |
+| glassdoor.com | Jobs & business | Shows a robot check | 30 Dec 2026 |
+| google.com (Jobs) | Jobs & business | Shows a robot check | 30 Dec 2026 |
+| indeed.com | Jobs & business | Shows a sign-in page or a robot check instead of the site | 30 Dec 2026 |
+| yelp.com | Jobs & business | Blocks the visit with its own message | 30 Dec 2026 |
+| zoominfo.com | Jobs & business | Shows a "press and hold" check | 30 Dec 2026 |
+| seekingalpha.com | News & finance | Shows a "press and hold" check | 30 Dec 2026 |
+| reddit.com | Search, social & tools | Shows a robot check | 30 Dec 2026 |
+| yandex.com | Search, social & tools | Shows a robot check | 30 Dec 2026 |
 
 ## All websites by category
 
-\* Works when the cloud browser connects through a different proxy than the default one (for example your own residential proxy).
+\* Works through a different residential proxy provider than the first one we tried.
 
-† Works with the [challenge service](https://www.clearcotelabs.com/docs/cloud/challenges) turned on, which answers the picture puzzle or check the site sometimes shows.
-
-§ Works with a visible browser window (`headless=False` in Python, `headless: false` in Node.js) instead of the default. Websites marked \*§ worked with a different proxy and a visible window together.
-
-‡ Works when the page is opened the way a person does: from the site's home page and its own login link. Opened directly, the login address always asks for a text code first.
+† Works when the page is opened the way a person does: from the site's home page and its own login link. Opened directly, the login address asks for a text code first.
 
 ### Shopping & marketplaces
 
-64 of 72 work
+65 of 72 work
 
 | Website | Status | Last checked |
 | --- | :---: | :---: |
@@ -64,7 +64,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | allegro.pl | ✅ Works | 30 Dec 2026 |
 | amazon.com | ✅ Works | 30 Dec 2026 |
 | bestbuy.com | ✅ Works | 30 Dec 2026 |
-| bol.com | ❌ Not yet | 30 Dec 2026 |
+| bol.com | ✅ Works\* | 30 Dec 2026 |
 | canadagoose.com | ✅ Works | 30 Dec 2026 |
 | cdiscount.com | ✅ Works | 30 Dec 2026 |
 | chewy.com | ✅ Works | 30 Dec 2026 |
@@ -73,10 +73,10 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | depop.com | ✅ Works | 30 Dec 2026 |
 | dickssportinggoods.com | ✅ Works | 30 Dec 2026 |
 | digikey.com | ✅ Works | 30 Dec 2026 |
-| ebay.com | ❌ Not yet | 30 Dec 2026 |
+| ebay.com | ✅ Works\* | 30 Dec 2026 |
 | electrical.com | ✅ Works | 30 Dec 2026 |
 | etsy.com | ✅ Works | 30 Dec 2026 |
-| farfetch.com | ✅ Works | 30 Dec 2026 |
+| farfetch.com | ✅ Works\* | 30 Dec 2026 |
 | fashionphile.com | ✅ Works | 30 Dec 2026 |
 | flipkart.com | ✅ Works | 30 Dec 2026 |
 | footlocker.com | ✅ Works | 30 Dec 2026 |
@@ -99,9 +99,9 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | nordstrom.com | ✅ Works | 30 Dec 2026 |
 | offerup.com | ✅ Works | 30 Dec 2026 |
 | otto.de | ✅ Works | 30 Dec 2026 |
-| ozon.ru | ✅ Works§ | 30 Dec 2026 |
+| ozon.ru | ✅ Works\* | 30 Dec 2026 |
 | petco.com | ✅ Works | 30 Dec 2026 |
-| pokemoncenter.com | ❌ Not yet | 30 Dec 2026 |
+| pokemoncenter.com | ✅ Works | 30 Dec 2026 |
 | poshmark.com | ✅ Works | 30 Dec 2026 |
 | radwell.com | ✅ Works | 30 Dec 2026 |
 | rakuten.co.jp | ✅ Works | 30 Dec 2026 |
@@ -115,7 +115,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | ssense.com | ✅ Works | 30 Dec 2026 |
 | stockx.com | ✅ Works | 30 Dec 2026 |
 | taobao.com | ✅ Works | 30 Dec 2026 |
-| target.com | ✅ Works | 30 Dec 2026 |
+| target.com | ❌ Not yet | 30 Dec 2026 |
 | temu.com | ✅ Works | 30 Dec 2026 |
 | totalwine.com | ✅ Works | 30 Dec 2026 |
 | ulta.com | ✅ Works | 30 Dec 2026 |
@@ -123,7 +123,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | vestiairecollective.com | ✅ Works | 30 Dec 2026 |
 | vinted.fr | ✅ Works | 30 Dec 2026 |
 | walmart.com | ✅ Works | 30 Dec 2026 |
-| wayfair.com | ✅ Works | 30 Dec 2026 |
+| wayfair.com | ❌ Not yet | 30 Dec 2026 |
 | wildberries.ru | ✅ Works | 30 Dec 2026 |
 | worten.pt | ✅ Works | 30 Dec 2026 |
 | zalando.de | ✅ Works | 30 Dec 2026 |
@@ -132,7 +132,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 
 ### Groceries & delivery
 
-8 of 9 work
+9 of 9 work
 
 | Website | Status | Last checked |
 | --- | :---: | :---: |
@@ -140,7 +140,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | doordash.com | ✅ Works | 30 Dec 2026 |
 | instacart.com | ✅ Works | 30 Dec 2026 |
 | kroger.com | ✅ Works | 30 Dec 2026 |
-| opentable.com | ❌ Not yet | 30 Dec 2026 |
+| opentable.com | ✅ Works | 30 Dec 2026 |
 | randalls.com | ✅ Works | 30 Dec 2026 |
 | stopandshop.com | ✅ Works | 30 Dec 2026 |
 | tesco.ie | ✅ Works | 30 Dec 2026 |
@@ -148,7 +148,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 
 ### Travel & hotels
 
-29 of 31 work
+28 of 31 work
 
 | Website | Status | Last checked |
 | --- | :---: | :---: |
@@ -162,16 +162,16 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | delta.com | ✅ Works\* | 30 Dec 2026 |
 | easyjet.com | ✅ Works | 30 Dec 2026 |
 | elal.com | ✅ Works | 30 Dec 2026 |
-| emirates.com | ✅ Works§ | 30 Dec 2026 |
-| expedia.com | ✅ Works | 30 Dec 2026 |
+| emirates.com | ✅ Works\* | 30 Dec 2026 |
+| expedia.com | ❌ Not yet | 30 Dec 2026 |
 | goibibo.com | ❌ Not yet | 30 Dec 2026 |
 | google.com (Flights) | ✅ Works | 30 Dec 2026 |
-| hilton.com | ✅ Works\*§ | 30 Dec 2026 |
+| hilton.com | ✅ Works\* | 30 Dec 2026 |
 | hyatt.com | ✅ Works | 30 Dec 2026 |
 | jetblue.com | ✅ Works | 30 Dec 2026 |
 | kayak.com | ✅ Works | 30 Dec 2026 |
 | lufthansa.com | ✅ Works | 30 Dec 2026 |
-| marriott.com | ✅ Works§ | 30 Dec 2026 |
+| marriott.com | ✅ Works | 30 Dec 2026 |
 | priceline.com | ✅ Works | 30 Dec 2026 |
 | qatarairways.com | ✅ Works | 30 Dec 2026 |
 | ryanair.com | ✅ Works | 30 Dec 2026 |
@@ -179,14 +179,14 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | southwest.com | ✅ Works | 30 Dec 2026 |
 | tripadvisor.com | ✅ Works | 30 Dec 2026 |
 | trivago.com | ✅ Works | 30 Dec 2026 |
-| turkishairlines.com | ✅ Works | 30 Dec 2026 |
+| turkishairlines.com | ✅ Works\* | 30 Dec 2026 |
 | united.com | ✅ Works | 30 Dec 2026 |
 | voeazul.com.br | ❌ Not yet | 30 Dec 2026 |
 | wizzair.com | ✅ Works | 30 Dec 2026 |
 
 ### Real estate
 
-19 of 19 work
+18 of 19 work
 
 | Website | Status | Last checked |
 | --- | :---: | :---: |
@@ -207,7 +207,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | redfin.com | ✅ Works | 30 Dec 2026 |
 | rightmove.co.uk | ✅ Works | 30 Dec 2026 |
 | seloger.com | ✅ Works | 30 Dec 2026 |
-| zillow.com | ✅ Works | 30 Dec 2026 |
+| zillow.com | ❌ Not yet | 30 Dec 2026 |
 | zoopla.co.uk | ✅ Works | 30 Dec 2026 |
 
 ### Cars
@@ -237,7 +237,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | lords.org | ✅ Works | 30 Dec 2026 |
 | seatgeek.com | ✅ Works | 30 Dec 2026 |
 | stubhub.com | ✅ Works | 30 Dec 2026 |
-| ticketek.com.au | ✅ Works\*§ | 30 Dec 2026 |
+| ticketek.com.au | ✅ Works\* | 30 Dec 2026 |
 | ticketmaster.com | ✅ Works | 30 Dec 2026 |
 | ticketmaster.it | ✅ Works | 30 Dec 2026 |
 | tickets.com | ✅ Works | 30 Dec 2026 |
@@ -245,7 +245,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 
 ### Jobs & business
 
-12 of 15 work
+9 of 15 work
 
 | Website | Status | Last checked |
 | --- | :---: | :---: |
@@ -254,20 +254,20 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | crunchbase.com | ✅ Works | 30 Dec 2026 |
 | fiverr.com | ✅ Works | 30 Dec 2026 |
 | g2.com | ❌ Not yet | 30 Dec 2026 |
-| glassdoor.com | ✅ Works | 30 Dec 2026 |
+| glassdoor.com | ❌ Not yet | 30 Dec 2026 |
 | google.com (Jobs) | ❌ Not yet | 30 Dec 2026 |
-| indeed.com | ✅ Works | 30 Dec 2026 |
+| indeed.com | ❌ Not yet | 30 Dec 2026 |
 | linkedin.com | ✅ Works | 30 Dec 2026 |
 | trustpilot.com | ✅ Works | 30 Dec 2026 |
 | upwork.com | ✅ Works | 30 Dec 2026 |
 | wellfound.com | ✅ Works | 30 Dec 2026 |
 | yellowpages.com | ✅ Works | 30 Dec 2026 |
 | yelp.com | ❌ Not yet | 30 Dec 2026 |
-| zoominfo.com | ✅ Works§ | 30 Dec 2026 |
+| zoominfo.com | ❌ Not yet | 30 Dec 2026 |
 
 ### News & finance
 
-11 of 11 work
+10 of 11 work
 
 | Website | Status | Last checked |
 | --- | :---: | :---: |
@@ -278,7 +278,7 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | finanzen.ch | ✅ Works | 30 Dec 2026 |
 | investing.com | ✅ Works | 30 Dec 2026 |
 | nytimes.com | ✅ Works | 30 Dec 2026 |
-| seekingalpha.com | ✅ Works | 30 Dec 2026 |
+| seekingalpha.com | ❌ Not yet | 30 Dec 2026 |
 | stern.de | ✅ Works | 30 Dec 2026 |
 | tradingview.com | ✅ Works | 30 Dec 2026 |
 | wsj.com | ✅ Works | 30 Dec 2026 |
@@ -328,28 +328,28 @@ A public status list of **207 popular websites** and whether they load in a [Cle
 | duckduckgo.com | ✅ Works | 30 Dec 2026 |
 | facebook.com | ✅ Works | 30 Dec 2026 |
 | gettyimages.com | ✅ Works | 30 Dec 2026 |
-| godaddy.com | ✅ Works | 30 Dec 2026 |
-| google.com (Search) | ❌ Not yet | 30 Dec 2026 |
+| godaddy.com | ✅ Works\* | 30 Dec 2026 |
+| google.com (Search) | ✅ Works | 30 Dec 2026 |
 | instagram.com | ✅ Works | 30 Dec 2026 |
 | leboncoin.fr | ✅ Works | 30 Dec 2026 |
 | lesfurets.com | ✅ Works | 30 Dec 2026 |
-| naver.com | ✅ Works | 30 Dec 2026 |
+| naver.com | ✅ Works\* | 30 Dec 2026 |
 | perplexity.ai | ✅ Works | 30 Dec 2026 |
 | reddit.com | ❌ Not yet | 30 Dec 2026 |
 | similarweb.com | ✅ Works | 30 Dec 2026 |
 | tiktok.com | ✅ Works | 30 Dec 2026 |
 | x.com | ✅ Works | 30 Dec 2026 |
-| yahoo.co.jp (login) | ✅ Works‡ | 30 Dec 2026 |
-| yandex.com | ✅ Works† | 30 Dec 2026 |
+| yahoo.co.jp (login) | ✅ Works† | 30 Dec 2026 |
+| yandex.com | ❌ Not yet | 30 Dec 2026 |
 
 
 ## Benchmark (strict rules)
 
-A separate, stricter one-day test on 16 October 2026: 91 websites, each loaded twice in a fresh headless cloud browser, with 30 seconds to show the real page and no clicks, no typing and no automatic help. Run twice on the same day, the real page was served in **86.3%** (157/182) and **85.2%** (155/182) of loads. Per-website results and the exact rules: **[BENCHMARK.md](BENCHMARK.md)**.
+A separate, stricter one-day test of our **hosted cloud browsers** (not the PC used for the list above) on 16 October 2026: 91 websites, each loaded twice in a fresh headless cloud browser, with 30 seconds to show the real page and no clicks, no typing and no automatic help. Run twice on the same day, the real page was served in **86.3%** (157/182) and **85.2%** (155/182) of loads. Per-website results and the exact rules: **[BENCHMARK.md](BENCHMARK.md)**.
 
 ## How we test
 
-Each website is opened in a fresh Clearcote hosted cloud browser, logged out, on its public home page or a public page such as a company or product page. A website counts as working when the site's own page appears with nothing in the way, confirmed on a screenshot. **Last checked** is the date of that check. A website that failed was tried again, with a visible window and through a different proxy, before we marked it as not working. Websites change often, so a status can change between checks.
+Each website is opened in a fresh Clearcote browser on a Windows 11 PC, logged out, on its public home page or a public page such as a company or product page. The browser is release r83 (Chromium 159) with a visible window, a new fingerprint for each website, and a residential proxy in the website's own country, so the time zone and language match the IP address. No puzzle or robot check is solved for it. A website counts as working when the site's own page appears with nothing in the way, confirmed on a screenshot. A website that failed was tried again, also through a second proxy provider, before we marked it as not working. **Last checked** is the date of that check. Websites change often, and results can differ per IP address, so a status can change between checks. Our hosted cloud browsers can give different results.
 
 We only load public pages: no logins, no accounts, no purchases, and no data from the sites is stored or published here.
 
