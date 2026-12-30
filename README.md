@@ -1,6 +1,20 @@
+<div align="center">
+
+<img src="docs/assets/readme-banner.png" alt="Clearcote Tracker: which websites work in a cloud browser, next to Clyde the chameleon" width="100%" />
+
 # Clearcote Tracker: which websites work in a cloud browser
 
-![works: 205](https://img.shields.io/badge/works-205-2ea043?style=for-the-badge) ![not yet: 2](https://img.shields.io/badge/not_yet-2-8b949e?style=for-the-badge) ![websites: 207](https://img.shields.io/badge/websites-207-0969da?style=for-the-badge) ![updated: 15 Oct 2026](https://img.shields.io/badge/updated-15_Oct_2026-6e7781?style=for-the-badge)
+**207 popular websites, checked in a hosted browser.**
+
+![works: 205](https://img.shields.io/badge/works-205-12b9ad?style=flat-square&labelColor=0d0f14)
+![not yet: 2](https://img.shields.io/badge/not_yet-2-12b9ad?style=flat-square&labelColor=0d0f14)
+![websites: 207](https://img.shields.io/badge/websites-207-12b9ad?style=flat-square&labelColor=0d0f14)
+![updated: 15 Oct 2026](https://img.shields.io/badge/updated-15_Oct_2026-12b9ad?style=flat-square&labelColor=0d0f14)
+[![Discord](https://img.shields.io/badge/Discord-join-12b9ad?logo=discord&logoColor=white&style=flat-square&labelColor=0d0f14&color=12b9ad)](https://discord.gg/WxvCjAnXZm)
+
+[Website](https://www.clearcotelabs.com/?utm_source=github&utm_medium=readme&utm_content=hero-nav) · [Docs](https://www.clearcotelabs.com/docs?utm_source=github&utm_medium=readme&utm_content=hero-nav) · [Pricing](https://www.clearcotelabs.com/pricing?utm_source=github&utm_medium=readme&utm_content=hero-nav) · [Hosted browsers](https://www.clearcotelabs.com/docs/hosted-browsers?utm_source=github&utm_medium=readme&utm_content=hero-nav) · [Discord](https://discord.gg/WxvCjAnXZm)
+
+</div>
 
 A public status list of **207 popular websites** and whether they load in a [Clearcote](https://www.clearcotelabs.com) hosted cloud browser. Covers e-commerce, travel, real estate, tickets, jobs, news, social media, sports betting and more.
 
@@ -326,6 +340,20 @@ We only load public pages: no logins, no accounts, no purchases, and no data fro
 ## Remove a website
 
 If you run a listed website and want it removed from this list, [open an issue](https://github.com/clearcotelabs/clearcote-tracker/issues) or email [info@clearcotelabs.com](mailto:info@clearcotelabs.com). We remove it within 7 days.
+
+## More from Clearcote
+
+<img src="docs/assets/clyde.svg" alt="Clyde, the Clearcote chameleon" width="120" align="right" />
+
+| | |
+|---|---|
+| [Clearcote Browser](https://github.com/clearcotelabs/clearcote-browser) | The browser itself, with SDKs for Python, Node.js and .NET |
+| [Profile Manager](https://github.com/clearcotelabs/clearcote-profile-manager) | Create, organize and launch browser profiles from a desktop app |
+| [Jet](https://github.com/clearcotelabs/clearcote-jet) | An agent that does a task on a website for you |
+| [Profiles](https://github.com/clearcotelabs/clearcote-profiles) | Ready-to-use device profiles from real machines |
+| [Hermes plugin](https://github.com/clearcotelabs/hermes-browser-clearcote) | Clearcote as the browser for Hermes Agent |
+
+[Website](https://www.clearcotelabs.com/?utm_source=github&utm_medium=readme&utm_content=more) · [Docs](https://www.clearcotelabs.com/docs?utm_source=github&utm_medium=readme&utm_content=more) · [Pricing](https://www.clearcotelabs.com/pricing?utm_source=github&utm_medium=readme&utm_content=more) · [Discord](https://discord.gg/WxvCjAnXZm)
 
 ---
 
