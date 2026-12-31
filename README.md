@@ -16,6 +16,8 @@
 
 </div>
 
+<img src="docs/assets/how-it-helps.gif" alt="Six example websites are opened in Clearcote one by one. The public list notes which work and, for the ones that do not, what they show." width="100%" />
+
 A public status list of **207 popular websites** and whether they load in the [Clearcote](https://www.clearcotelabs.com) browser, running on a normal Windows PC. Covers e-commerce, travel, real estate, tickets, jobs, news, social media, sports betting and more.
 
 **Jump to:** [Doesn't work yet](#-doesnt-work-yet) · [Benchmark](#benchmark-strict-rules) · [All websites](#all-websites-by-category) · [Shopping & marketplaces](#shopping--marketplaces) · [Groceries & delivery](#groceries--delivery) · [Travel & hotels](#travel--hotels) · [Real estate](#real-estate) · [Cars](#cars) · [Tickets & events](#tickets--events) · [Jobs & business](#jobs--business) · [News & finance](#news--finance) · [Shipping & logistics](#shipping--logistics) · [Apps & media](#apps--media) · [Sports betting](#sports-betting) · [Search, social & tools](#search-social--tools)
